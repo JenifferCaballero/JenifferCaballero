@@ -1,16 +1,29 @@
-## Hi there 👋
+# ¡Hola! Soy Jeniffer Stefany Caballero Sarmiento 👋
 
-<!--
-**JenifferCaballero/JenifferCaballero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### **Analista de Datos | Desarrolladora Backend | Ingeniera Química**
 
-Here are some ideas to get you started:
+Me apasiona el recorrido completo de los datos: desde su almacenamiento y estructuración en el backend, hasta su procesamiento, análisis y transformación en respuestas de valor para la toma de decisiones. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi trayectoria profesional tiene sus raíces en la **Ingeniería Química y la investigación científica**, lo que ha moldeado en mí un pensamiento crítico riguroso, curiosidad constante y un enfoque de resolución de problemas basado firmemente en evidencias. Además, mi experiencia en la **línea de la enseñanza** me ha permitido desarrollar una habilidad crucial en el sector tecnológico: **comunicar ideas técnicas y complejas de forma clara y accesible**, facilitando el trabajo en equipos multidisciplinarios.
+
+---
+
+## 🛠️ Mi Stack Tecnológico
+
+A lo largo de mi transición al sector tecnológico y mi formación en programas especializados, he consolidado habilidades en:
+
+| Área | Tecnologías y Herramientas |
+| :--- | :--- |
+| **Análisis e Ingeniería de Datos** | Python, SQL, Databricks, Power BI |
+| **Desarrollo Backend** | JavaScript, Node.js, Express |
+| **Metodologías y Entornos** | Git & GitHub, Trabajo Colaborativo (No Country), Metodologías Ágiles |
+
+> *Nota: Siento una especial afinidad por **Databricks** debido a su versatilidad y potencia para unificar la ingeniería y el análisis de datos a gran escala.*
+
+---
+
+## 📬 Contacto
+Estoy en constante aprendizaje y abierta a oportunidades donde pueda combinar creatividad, pensamiento crítico y tecnología para generar soluciones de impacto.
+
+* 💼 [LinkedIn:](www.linkedin.com/in/jeniffercaballero-analistadata)
+* 📧 [Email:](jscaballeros@unal.edu.co)
